@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spa by Lynda</title>
+<meta name="claude:search" content="Modèle de boutique en ligne Spa by Lynda : savons artisanaux, scrubs, sel de bain et accessoires de douche, avec vidéo, rangées défilantes et panier. Style beige crème.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Great+Vibes&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><span class="logo">Lynda <small>✿ Spa by Lynda</small></span><nav><a href="#savons">Savons</a><a href="#scrubs">Scrubs</a><a href="#plus">Outils et bain</a><a href="#contact">Contact</a></nav><button id="open">Panier (<span id="n">0</span>)</button></header>
+<div class="hero"><video src="video-01.mp4" autoplay muted loop playsinline></video><div><h1><small style="font:24px Marcellus,serif;display:block">✿ Spa by ✿</small><span style="font:1.5em/1.2 'Great Vibes',cursive">Lynda</span></h1><h2 style="padding:0;margin:12px 0">Prenez soin de vous</h2><p>Offrez-vous un moment rien qu’à vous, et ajoutez une touche de douceur à votre routine avec nos savons et nos scrubs coco et café.</p><button style="margin:0 8px 8px 0" onclick="document.getElementById('savons').scrollIntoView({behavior:'smooth'})">Voir les savons</button><button style="margin:0 8px 8px 0" onclick="document.getElementById('scrubs').scrollIntoView({behavior:'smooth'})">Voir les scrubs</button><button style="margin:0 8px 8px 0" onclick="document.getElementById('plus').scrollIntoView({behavior:'smooth'})">Voir les outils</button></div></div>
+<section id="savons"><h2>Nos savons</h2><div class="row"></div></section>
+<section id="scrubs"><h2>Nos scrubs</h2><div class="row"></div></section>
+<section id="plus"><h2>Outils, bain et massage</h2><div class="row"></div></section>
+<section id="contact" style="text-align:center"><h2>Contact</h2><p>Téléphone et WhatsApp : <a href="https://wa.me/213793014687" target="_blank" rel="noopener" style="color:inherit;font-weight:700">0793 01 46 87</a><br>Instagram : @spa.by.lynda<br>Adresse : votre ville, Algérie</p></section>
+<footer>Spa by Lynda. Paiement à la livraison.</footer>
+<dialog id="d"><h2 style="padding:0">Votre panier</h2><ul id="l"></ul><p><b id="t"></b></p><input id="nom" placeholder="Nom et prénom"><input id="tel" type="tel" placeholder="Téléphone"><textarea id="adr" placeholder="Wilaya et adresse"></textarea><button id="ok">Valider la commande</button> <button onclick="d.close()">Fermer</button><p id="msg" role="status"></p></dialog>
+<script src="produits.js"></script>
+<script src="script.js"></script></body></html>
